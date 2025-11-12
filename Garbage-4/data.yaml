@@ -1,0 +1,14 @@
+names:
+- Biodegradable
+- Recyclable
+- Residual
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: garbage-lzfii
+  url: https://universe.roboflow.com/james-qidui/garbage-lzfii/dataset/4
+  version: 4
+  workspace: james-qidui
+test: ../test/images
+train: ../train/images
+val: ../valid/images
